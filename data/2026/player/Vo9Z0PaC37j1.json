@@ -2,13 +2,32 @@
   "user_id": "Vo9Z0PaC37j1",
   "player_name": "Oisin Donnelly",
   "total_points": 210.503,
-  "events_played": 8,
+  "events_played": 9,
   "best_finish": 2,
   "regions": [
     "NI"
   ],
   "team": "The Grimsy Boys",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 25,
+      "max_points": 100,
+      "points": 20.0,
+      "faction": "Astra Militarum",
+      "team": "The Grimsy Boys",
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 4,
+      "counts": false
+    },
     {
       "event_id": "qLySu85Tidra",
       "prefix": "qLySu85Tidra",
@@ -166,12 +185,12 @@
   "faction_points": [
     {
       "faction": "Astra Militarum",
-      "points": 320.135,
-      "events_played": 8,
-      "games_played": 30,
-      "win_rate": 0.5833,
+      "points": 340.135,
+      "events_played": 9,
+      "games_played": 35,
+      "win_rate": 0.5286,
       "x1_points": 5
     }
   ],
-  "rank": 51
+  "rank": 53
 }

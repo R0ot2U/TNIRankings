@@ -2,13 +2,32 @@
   "user_id": "CluWg2oAoX",
   "player_name": "Aaron Buckley",
   "total_points": 241.518,
-  "events_played": 10,
+  "events_played": 11,
   "best_finish": 3,
   "regions": [
     "NI"
   ],
   "team": "Sink",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 21,
+      "max_points": 100,
+      "points": 33.333,
+      "faction": "Blood Angels",
+      "team": "Sink",
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "counts": false
+    },
     {
       "event_id": "Yxp2DxxyNjuu",
       "prefix": "Yxp2DxxyNjuu",
@@ -217,7 +236,15 @@
       "games_played": 14,
       "win_rate": 0.6786,
       "x1_points": 0
+    },
+    {
+      "faction": "Blood Angels",
+      "points": 33.333,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.6667,
+      "x1_points": 2
     }
   ],
-  "rank": 43
+  "rank": 44
 }

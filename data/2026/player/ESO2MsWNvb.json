@@ -2,13 +2,32 @@
   "user_id": "ESO2MsWNvb",
   "player_name": "Lee McInerney",
   "total_points": 283.651,
-  "events_played": 7,
+  "events_played": 8,
   "best_finish": 6,
   "regions": [
     "NI"
   ],
   "team": "Dundalk Gaming Community",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 22,
+      "max_points": 100,
+      "points": 30.0,
+      "faction": "Blood Angels",
+      "team": "Dundalk Gaming Community",
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "counts": false
+    },
     {
       "event_id": "Yxp2DxxyNjuu",
       "prefix": "Yxp2DxxyNjuu",
@@ -176,7 +195,15 @@
       "games_played": 6,
       "win_rate": 0.3333,
       "x1_points": 0
+    },
+    {
+      "faction": "Blood Angels",
+      "points": 30.0,
+      "events_played": 1,
+      "games_played": 5,
+      "win_rate": 0.4,
+      "x1_points": 0
     }
   ],
-  "rank": 28
+  "rank": 30
 }

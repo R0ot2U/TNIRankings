@@ -1,14 +1,33 @@
 {
   "user_id": "1VXNsW0BL9ma",
   "player_name": "Aubrey Spence",
-  "total_points": 37.878,
-  "events_played": 3,
+  "total_points": 41.211,
+  "events_played": 4,
   "best_finish": 13,
   "regions": [
     "NI"
   ],
   "team": null,
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 30,
+      "max_points": 100,
+      "points": 3.333,
+      "faction": "Emperor's Children",
+      "team": null,
+      "forced": false,
+      "wins": 0,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    },
     {
       "event_id": "Yxp2DxxyNjuu",
       "prefix": "Yxp2DxxyNjuu",
@@ -71,12 +90,12 @@
   "faction_points": [
     {
       "faction": "Emperor's Children",
-      "points": 37.878,
-      "events_played": 3,
-      "games_played": 11,
-      "win_rate": 0.1818,
+      "points": 41.211,
+      "events_played": 4,
+      "games_played": 14,
+      "win_rate": 0.1429,
       "x1_points": 0
     }
   ],
-  "rank": 318
+  "rank": 310
 }

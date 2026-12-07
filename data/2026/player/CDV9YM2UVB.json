@@ -1,14 +1,33 @@
 {
   "user_id": "CDV9YM2UVB",
   "player_name": "Gary Mcneill",
-  "total_points": 242.25,
-  "events_played": 8,
+  "total_points": 292.917,
+  "events_played": 9,
   "best_finish": 5,
   "regions": [
     "NI"
   ],
   "team": "Legio Dál Riata",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 5,
+      "max_points": 100,
+      "points": 86.667,
+      "faction": "Death Guard",
+      "team": "Legio Dál Riata",
+      "forced": false,
+      "wins": 3,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    },
     {
       "event_id": "Yxp2DxxyNjuu",
       "prefix": "Yxp2DxxyNjuu",
@@ -64,7 +83,7 @@
       "wins": 2,
       "draws": 0,
       "losses": 1,
-      "counts": true
+      "counts": false
     },
     {
       "event_id": "UJeD8FTdEbUF",
@@ -166,10 +185,10 @@
   "faction_points": [
     {
       "faction": "Death Guard",
-      "points": 190.521,
-      "events_played": 5,
-      "games_played": 19,
-      "win_rate": 0.4737,
+      "points": 277.188,
+      "events_played": 6,
+      "games_played": 24,
+      "win_rate": 0.5,
       "x1_points": 2
     },
     {
@@ -189,5 +208,5 @@
       "x1_points": 0
     }
   ],
-  "rank": 41
+  "rank": 26
 }

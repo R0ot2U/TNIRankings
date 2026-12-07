@@ -2,13 +2,32 @@
   "user_id": "QM9BQMN892",
   "player_name": "Aoife Kerins",
   "total_points": 208.402,
-  "events_played": 9,
+  "events_played": 10,
   "best_finish": 3,
   "regions": [
     "NI"
   ],
   "team": "QUB Dragonslayers ",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 20,
+      "max_points": 100,
+      "points": 36.667,
+      "faction": "Death Guard",
+      "team": "QUB Dragonslayers ",
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "counts": false
+    },
     {
       "event_id": "lpUy1qWvgwlx",
       "prefix": "lpUy1qWvgwlx",
@@ -185,10 +204,10 @@
   "faction_points": [
     {
       "faction": "Death Guard",
-      "points": 265.754,
-      "events_played": 6,
-      "games_played": 20,
-      "win_rate": 0.675,
+      "points": 302.421,
+      "events_played": 7,
+      "games_played": 25,
+      "win_rate": 0.62,
       "x1_points": 5
     },
     {
@@ -216,5 +235,5 @@
       "x1_points": 0
     }
   ],
-  "rank": 53
+  "rank": 55
 }

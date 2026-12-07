@@ -1,8 +1,8 @@
 {
   "user_id": "F9dg7AOnF7dD",
   "player_name": "David Anderson",
-  "total_points": 140.732,
-  "events_played": 12,
+  "total_points": 178.641,
+  "events_played": 13,
   "best_finish": 13,
   "regions": [
     "NI",
@@ -10,6 +10,25 @@
   ],
   "team": null,
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 13,
+      "max_points": 100,
+      "points": 60.0,
+      "faction": "Orks",
+      "team": null,
+      "forced": false,
+      "wins": 3,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    },
     {
       "event_id": "Yxp2DxxyNjuu",
       "prefix": "Yxp2DxxyNjuu",
@@ -160,7 +179,7 @@
       "wins": 1,
       "draws": 0,
       "losses": 2,
-      "counts": true
+      "counts": false
     },
     {
       "event_id": "NxXFuKF8loah",
@@ -243,12 +262,12 @@
   "faction_points": [
     {
       "faction": "Orks",
-      "points": 240.732,
-      "events_played": 12,
-      "games_played": 44,
-      "win_rate": 0.3068,
+      "points": 300.732,
+      "events_played": 13,
+      "games_played": 49,
+      "win_rate": 0.3367,
       "x1_points": 2
     }
   ],
-  "rank": 110
+  "rank": 75
 }

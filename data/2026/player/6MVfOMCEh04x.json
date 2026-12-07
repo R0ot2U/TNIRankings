@@ -1,14 +1,33 @@
 {
   "user_id": "6MVfOMCEh04x",
   "player_name": "Conor Teer",
-  "total_points": 138.08,
-  "events_played": 3,
+  "total_points": 151.413,
+  "events_played": 4,
   "best_finish": 4,
   "regions": [
     "NI"
   ],
   "team": "Exploding Dice",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 27,
+      "max_points": 100,
+      "points": 13.333,
+      "faction": "World Eaters",
+      "team": "Exploding Dice",
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    },
     {
       "event_id": "lpUy1qWvgwlx",
       "prefix": "lpUy1qWvgwlx",
@@ -71,12 +90,12 @@
   "faction_points": [
     {
       "faction": "World Eaters",
-      "points": 138.08,
-      "events_played": 3,
-      "games_played": 10,
-      "win_rate": 0.6,
+      "points": 151.413,
+      "events_played": 4,
+      "games_played": 13,
+      "win_rate": 0.5385,
       "x1_points": 3
     }
   ],
-  "rank": 111
+  "rank": 104
 }

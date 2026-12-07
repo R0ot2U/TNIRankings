@@ -1,14 +1,33 @@
 {
   "user_id": "wIvemhTcj1o3",
-  "player_name": "Elly Carpenter",
-  "total_points": 109.733,
-  "events_played": 3,
+  "player_name": "Mae Carpenter",
+  "total_points": 119.733,
+  "events_played": 4,
   "best_finish": 11,
   "regions": [
     "NI"
   ],
   "team": "QUB Dragonslayers ",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 28,
+      "max_points": 100,
+      "points": 10.0,
+      "faction": "World Eaters",
+      "team": "QUB Dragonslayers ",
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    },
     {
       "event_id": "2K77Ck5lQLUE",
       "prefix": "2K77Ck5lQLUE",
@@ -84,7 +103,15 @@
       "games_played": 6,
       "win_rate": 0.5,
       "x1_points": 1
+    },
+    {
+      "faction": "World Eaters",
+      "points": 10.0,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 0.3333,
+      "x1_points": 0
     }
   ],
-  "rank": 148
+  "rank": 138
 }

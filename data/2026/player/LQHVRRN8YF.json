@@ -1,8 +1,8 @@
 {
   "user_id": "LQHVRRN8YF",
   "player_name": "Scott Palmer",
-  "total_points": 237.635,
-  "events_played": 10,
+  "total_points": 280.267,
+  "events_played": 11,
   "best_finish": 3,
   "regions": [
     "NI",
@@ -10,6 +10,25 @@
   ],
   "team": "Legio Dál Riata",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 4,
+      "max_points": 100,
+      "points": 90.0,
+      "faction": "Imperial Knights",
+      "team": "Legio Dál Riata",
+      "forced": false,
+      "wins": 4,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    },
     {
       "event_id": "e0n7YCU8n79X",
       "prefix": "e0n7YCU8n79X",
@@ -160,7 +179,7 @@
       "wins": 2,
       "draws": 1,
       "losses": 2,
-      "counts": true
+      "counts": false
     },
     {
       "event_id": "1fKDXYIXB8ap",
@@ -205,12 +224,12 @@
   "faction_points": [
     {
       "faction": "Imperial Knights",
-      "points": 456.117,
-      "events_played": 10,
-      "games_played": 37,
-      "win_rate": 0.6216,
-      "x1_points": 5
+      "points": 546.117,
+      "events_played": 11,
+      "games_played": 42,
+      "win_rate": 0.6429,
+      "x1_points": 7
     }
   ],
-  "rank": 44
+  "rank": 33
 }

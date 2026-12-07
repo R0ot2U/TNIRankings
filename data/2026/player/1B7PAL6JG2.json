@@ -1,14 +1,33 @@
 {
   "user_id": "1B7PAL6JG2",
   "player_name": "Isaac Mclarnon",
-  "total_points": 87.5,
-  "events_played": 3,
+  "total_points": 140.833,
+  "events_played": 4,
   "best_finish": 14,
   "regions": [
     "NI"
   ],
   "team": null,
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 15,
+      "max_points": 100,
+      "points": 53.333,
+      "faction": "World Eaters",
+      "team": null,
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    },
     {
       "event_id": "Yxp2DxxyNjuu",
       "prefix": "Yxp2DxxyNjuu",
@@ -78,6 +97,14 @@
       "x1_points": 0
     },
     {
+      "faction": "World Eaters",
+      "points": 53.333,
+      "events_played": 1,
+      "games_played": 5,
+      "win_rate": 0.4,
+      "x1_points": 0
+    },
+    {
       "faction": "Leagues of Votann",
       "points": 27.5,
       "events_played": 1,
@@ -86,5 +113,5 @@
       "x1_points": 0
     }
   ],
-  "rank": 188
+  "rank": 116
 }

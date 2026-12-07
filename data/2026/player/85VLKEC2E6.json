@@ -1,14 +1,33 @@
 {
   "user_id": "85VLKEC2E6",
   "player_name": "Mark McConnell",
-  "total_points": 134.667,
-  "events_played": 8,
+  "total_points": 141.333,
+  "events_played": 9,
   "best_finish": 11,
   "regions": [
     "NI"
   ],
   "team": null,
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 24,
+      "max_points": 100,
+      "points": 23.333,
+      "faction": "Tyranids",
+      "team": null,
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 4,
+      "counts": true
+    },
     {
       "event_id": "lpUy1qWvgwlx",
       "prefix": "lpUy1qWvgwlx",
@@ -45,7 +64,7 @@
       "wins": 1,
       "draws": 0,
       "losses": 2,
-      "counts": true
+      "counts": false
     },
     {
       "event_id": "1n5aSuTdt217",
@@ -166,12 +185,12 @@
   "faction_points": [
     {
       "faction": "Tyranids",
-      "points": 181.616,
-      "events_played": 8,
-      "games_played": 30,
-      "win_rate": 0.3333,
+      "points": 204.949,
+      "events_played": 9,
+      "games_played": 35,
+      "win_rate": 0.3143,
       "x1_points": 0
     }
   ],
-  "rank": 112
+  "rank": 115
 }

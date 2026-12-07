@@ -1,14 +1,33 @@
 {
   "user_id": "euCqSu5Egc",
   "player_name": "Cathal Mulvenna",
-  "total_points": 62.5,
-  "events_played": 1,
-  "best_finish": 19,
+  "total_points": 132.5,
+  "events_played": 2,
+  "best_finish": 10,
   "regions": [
     "NI"
   ],
   "team": "D6 Damage",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 10,
+      "max_points": 100,
+      "points": 70.0,
+      "faction": "Adeptus Custodes",
+      "team": "D6 Damage",
+      "forced": false,
+      "wins": 3,
+      "draws": 0,
+      "losses": 2,
+      "counts": true
+    },
     {
       "event_id": "UJeD8FTdEbUF",
       "prefix": "warpstorm_3_UJeD8FTdEbUF",
@@ -33,12 +52,12 @@
   "faction_points": [
     {
       "faction": "Adeptus Custodes",
-      "points": 62.5,
-      "events_played": 1,
-      "games_played": 5,
+      "points": 132.5,
+      "events_played": 2,
+      "games_played": 10,
       "win_rate": 0.6,
       "x1_points": 0
     }
   ],
-  "rank": 241
+  "rank": 119
 }

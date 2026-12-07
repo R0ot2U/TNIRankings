@@ -2,14 +2,33 @@
   "user_id": "PB8CBE84P1",
   "player_name": "Haydn Dempster",
   "total_points": 382.99,
-  "events_played": 11,
+  "events_played": 12,
   "best_finish": 1,
   "regions": [
     "NI",
     "ROI"
   ],
-  "team": null,
+  "team": "Sink",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 14,
+      "max_points": 100,
+      "points": 56.667,
+      "faction": "Emperor's Children",
+      "team": "Sink",
+      "forced": false,
+      "wins": 3,
+      "draws": 0,
+      "losses": 0,
+      "counts": false
+    },
     {
       "event_id": "ObdchVGpEPEb",
       "prefix": "broadsword_wargaming_40k_seasonal_major_x_ObdchVGpEPEb",
@@ -268,6 +287,14 @@
       "events_played": 1,
       "games_played": 3,
       "win_rate": 0.8333,
+      "x1_points": 0
+    },
+    {
+      "faction": "Emperor's Children",
+      "points": 56.667,
+      "events_played": 1,
+      "games_played": 3,
+      "win_rate": 1.0,
       "x1_points": 0
     },
     {

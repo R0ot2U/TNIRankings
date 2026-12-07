@@ -1,14 +1,33 @@
 {
   "user_id": "70MGQ5TPN1",
   "player_name": "Robert Duffin",
-  "total_points": 123.101,
-  "events_played": 3,
-  "best_finish": 6,
+  "total_points": 219.768,
+  "events_played": 4,
+  "best_finish": 2,
   "regions": [
     "NI"
   ],
   "team": "Legio Dál Riata",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 2,
+      "max_points": 100,
+      "points": 96.667,
+      "faction": "Space Marines (Astartes)",
+      "team": "Legio Dál Riata",
+      "forced": false,
+      "wins": 4,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    },
     {
       "event_id": "Pj8jG2ZS0n4N",
       "prefix": "Pj8jG2ZS0n4N",
@@ -71,12 +90,12 @@
   "faction_points": [
     {
       "faction": "Space Marines (Astartes)",
-      "points": 123.101,
-      "events_played": 3,
-      "games_played": 13,
-      "win_rate": 0.4615,
-      "x1_points": 1
+      "points": 219.768,
+      "events_played": 4,
+      "games_played": 18,
+      "win_rate": 0.5556,
+      "x1_points": 3
     }
   ],
-  "rank": 127
+  "rank": 48
 }

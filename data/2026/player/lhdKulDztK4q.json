@@ -1,14 +1,33 @@
 {
   "user_id": "lhdKulDztK4q",
   "player_name": "Jonny Fisher",
-  "total_points": 92.083,
-  "events_played": 4,
+  "total_points": 129.375,
+  "events_played": 5,
   "best_finish": 14,
   "regions": [
     "NI"
   ],
   "team": "Northern Wasters",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 17,
+      "max_points": 100,
+      "points": 46.667,
+      "faction": "Necrons",
+      "team": "Northern Wasters",
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    },
     {
       "event_id": "Pj8jG2ZS0n4N",
       "prefix": "Pj8jG2ZS0n4N",
@@ -64,7 +83,7 @@
       "wins": 0,
       "draws": 1,
       "losses": 2,
-      "counts": true
+      "counts": false
     },
     {
       "event_id": "1PpZD9LRYLI6",
@@ -90,12 +109,12 @@
   "faction_points": [
     {
       "faction": "Necrons",
-      "points": 92.083,
-      "events_played": 4,
-      "games_played": 16,
-      "win_rate": 0.2812,
+      "points": 138.75,
+      "events_played": 5,
+      "games_played": 21,
+      "win_rate": 0.3095,
       "x1_points": 0
     }
   ],
-  "rank": 173
+  "rank": 127
 }

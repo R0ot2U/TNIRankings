@@ -1,14 +1,33 @@
 {
   "user_id": "BJ3TMX419B",
   "player_name": "Donal Phillips",
-  "total_points": 28.697,
-  "events_played": 5,
+  "total_points": 49.114,
+  "events_played": 6,
   "best_finish": 14,
   "regions": [
     "NI"
   ],
   "team": null,
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 23,
+      "max_points": 100,
+      "points": 26.667,
+      "faction": "Aeldari",
+      "team": null,
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 4,
+      "counts": true
+    },
     {
       "event_id": "Yxp2DxxyNjuu",
       "prefix": "Yxp2DxxyNjuu",
@@ -45,7 +64,7 @@
       "wins": 0,
       "draws": 0,
       "losses": 5,
-      "counts": true
+      "counts": false
     },
     {
       "event_id": "78lO7npph1Rn",
@@ -109,12 +128,12 @@
   "faction_points": [
     {
       "faction": "Aeldari",
-      "points": 31.197,
-      "events_played": 5,
-      "games_played": 19,
-      "win_rate": 0.1053,
+      "points": 57.864,
+      "events_played": 6,
+      "games_played": 24,
+      "win_rate": 0.125,
       "x1_points": 0
     }
   ],
-  "rank": 359
+  "rank": 278
 }

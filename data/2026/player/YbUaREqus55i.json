@@ -1,14 +1,33 @@
 {
   "user_id": "YbUaREqus55i",
   "player_name": "Conor Fitzpatrick",
-  "total_points": 76.682,
-  "events_played": 3,
+  "total_points": 126.682,
+  "events_played": 4,
   "best_finish": 5,
   "regions": [
     "NI"
   ],
   "team": "The Grimsy Boys",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 16,
+      "max_points": 100,
+      "points": 50.0,
+      "faction": "Necrons",
+      "team": "The Grimsy Boys",
+      "forced": false,
+      "wins": 2,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    },
     {
       "event_id": "qLySu85Tidra",
       "prefix": "qLySu85Tidra",
@@ -71,12 +90,12 @@
   "faction_points": [
     {
       "faction": "Necrons",
-      "points": 76.682,
-      "events_played": 3,
-      "games_played": 11,
-      "win_rate": 0.3182,
+      "points": 126.682,
+      "events_played": 4,
+      "games_played": 16,
+      "win_rate": 0.3438,
       "x1_points": 1
     }
   ],
-  "rank": 217
+  "rank": 130
 }

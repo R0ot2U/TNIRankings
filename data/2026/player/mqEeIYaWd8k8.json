@@ -1,0 +1,44 @@
+{
+  "user_id": "mqEeIYaWd8k8",
+  "player_name": "Stephen Rosling",
+  "total_points": 6.667,
+  "events_played": 1,
+  "best_finish": 29,
+  "regions": [
+    "NI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 29,
+      "max_points": 100,
+      "points": 6.667,
+      "faction": "Orks",
+      "team": null,
+      "forced": false,
+      "wins": 0,
+      "draws": 0,
+      "losses": 5,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Orks",
+      "points": 6.667,
+      "events_played": 1,
+      "games_played": 5,
+      "win_rate": 0.0,
+      "x1_points": 0
+    }
+  ],
+  "rank": 492
+}

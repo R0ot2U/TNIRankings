@@ -2,7 +2,7 @@
   "user_id": "PXLnV9bNij",
   "player_name": "Mark Morrow",
   "total_points": 400.0,
-  "events_played": 8,
+  "events_played": 9,
   "best_finish": 1,
   "regions": [
     "NI",
@@ -10,6 +10,25 @@
   ],
   "team": "Northern Wasters",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 1,
+      "max_points": 100,
+      "points": 100.0,
+      "faction": "Orks",
+      "team": "Northern Wasters",
+      "forced": false,
+      "wins": 5,
+      "draws": 0,
+      "losses": 0,
+      "counts": true
+    },
     {
       "event_id": "ObdchVGpEPEb",
       "prefix": "broadsword_wargaming_40k_seasonal_major_x_ObdchVGpEPEb",
@@ -160,17 +179,17 @@
       "wins": 5,
       "draws": 0,
       "losses": 0,
-      "counts": true
+      "counts": false
     }
   ],
   "included_override": false,
   "faction_points": [
     {
       "faction": "Orks",
-      "points": 439.088,
-      "events_played": 5,
-      "games_played": 23,
-      "win_rate": 0.9565,
+      "points": 539.088,
+      "events_played": 6,
+      "games_played": 28,
+      "win_rate": 0.9643,
       "x1_points": 2
     },
     {

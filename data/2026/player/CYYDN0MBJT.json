@@ -1,14 +1,33 @@
 {
   "user_id": "CYYDN0MBJT",
   "player_name": "Peter Pratt",
-  "total_points": 49.091,
-  "events_played": 1,
+  "total_points": 142.424,
+  "events_played": 2,
   "best_finish": 3,
   "regions": [
     "NI"
   ],
   "team": "Exploding Dice",
   "events": [
+    {
+      "event_id": "kepK5OOxsIVS",
+      "prefix": "winter_war_zone_40k_gt_2026_kepK5OOxsIVS",
+      "event_name": "Winter War Zone 40K GT 2026",
+      "date": "2026-12-05",
+      "region": "NI",
+      "field_size": 30,
+      "rounds": 5,
+      "placing": 3,
+      "max_points": 100,
+      "points": 93.333,
+      "faction": "Adeptus Custodes",
+      "team": "Exploding Dice",
+      "forced": false,
+      "wins": 4,
+      "draws": 0,
+      "losses": 1,
+      "counts": true
+    },
     {
       "event_id": "lpUy1qWvgwlx",
       "prefix": "lpUy1qWvgwlx",
@@ -33,12 +52,12 @@
   "faction_points": [
     {
       "faction": "Adeptus Custodes",
-      "points": 49.091,
-      "events_played": 1,
-      "games_played": 3,
-      "win_rate": 1.0,
-      "x1_points": 0
+      "points": 142.424,
+      "events_played": 2,
+      "games_played": 8,
+      "win_rate": 0.875,
+      "x1_points": 2
     }
   ],
-  "rank": 277
+  "rank": 110
 }
