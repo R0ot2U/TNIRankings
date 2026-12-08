@@ -19,7 +19,7 @@ function safeUid(uid) {
 
 const BCP_EVENT = id => `https://www.bestcoastpairings.com/event/${id}`;
 
-const regionFilter = new Set(["NI"]);   // fixed to NI — includes every player with at least one NI event (overrides included); no filter UI
+const regionFilter = new Set(SITE_CONFIG.regionFilter);   // from assets/site-config.js — includes every player with an event in each listed region (empty = all); no filter UI
 let rankingRows = [];
 
 // Where this player ranks among the NI player pool (same tie-break as the
@@ -86,7 +86,7 @@ async function init() {
   document.getElementById("back-link").href = backLinkHref(year);
   rebaseLinks(siteBase(), "header a[href]");
 
-  document.title = `${p.player_name} — TNIRankings`;
+  document.title = `${p.player_name} — ${SITE_CONFIG.name}`;
   renderFooter(index);
   rebaseLinks(siteBase(), "footer a[href]");
 

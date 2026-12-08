@@ -21,13 +21,13 @@
 </header>
 
 <main class="legend-page">
-  <h1 style="color:var(--accent);font-size:1.5rem;margin:0 0 8px;">About TNIRankings</h1>
-  <p>TNIRankings is a yearly ranking of Warhammer&nbsp;40,000 players who compete in
+  <h1 style="color:var(--accent);font-size:1.5rem;margin:0 0 8px;">About <span data-site-name>TNIRankings</span></h1>
+  <p><span data-site-name>TNIRankings</span> is a yearly ranking of Warhammer&nbsp;40,000 players who compete in
      tournaments held in the Republic of Ireland (ROI) and Northern Ireland (NI).
      Results are sourced from Best Coast Pairings and New Recruit. Each season runs
-     from 1&nbsp;January to 31&nbsp;December. The rankings page shows the Northern
-     Ireland (NI) ranking: every player with at least one qualifying NI event that
-     season, including anyone topped up via a force-included override event.</p>
+     from 1&nbsp;January to 31&nbsp;December. The rankings page shows the
+     <span data-region-label>Northern Ireland</span> ranking: every player with at least
+     one qualifying event in that region that season, including anyone topped up via a force-included override event.</p>
 
   <div class="legend-heading">Which events count</div>
   <p>An event is included in a season when it is:</p>
@@ -90,6 +90,7 @@
 
 <footer id="site-footer"></footer>
 
+<script src="assets/site-config.js" defer></script>
 <script src="assets/app.js" defer></script>
 <script>
   // About page has no per-season data; still show a footer with build info if

@@ -181,7 +181,18 @@ function renderFooter(index) {
       <span>Source: Best Coast Pairings &amp; New Recruit${win ? " · " + win : ""}${built ? " · built " + built : ""}</span>
       <span class="footer-links">
         <a href="about.html">Methodology</a>
-        <a href="https://github.com/R0ot2U/TNIRankings" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="${SITE_CONFIG.repoUrl}" target="_blank" rel="noopener">GitHub ↗</a>
       </span>
     </div>`;
 }
+
+// Apply per-site branding (assets/site-config.js) to static markup.
+// The publisher also rewrites <title>/meta tags in the published copy so link previews match.
+function applyBranding() {
+  const cfg = window.SITE_CONFIG;
+  if (!cfg) return;
+  document.querySelectorAll(".site-logo, [data-site-name]").forEach(el => { el.textContent = cfg.name; });
+  document.querySelectorAll("[data-region-label]").forEach(el => { el.textContent = cfg.regionLabel; });
+  document.title = document.title.replace(/TNIRankings/g, cfg.name);
+}
+document.addEventListener("DOMContentLoaded", applyBranding);

@@ -23,7 +23,7 @@ const TIERS = [
 let rows = [];
 let factions = [];
 let year = null;
-const regionFilter = new Set(["NI"]);
+const regionFilter = new Set(SITE_CONFIG.regionFilter);   // from assets/site-config.js — includes every player with an event in each listed region (empty = all); no filter UI
 
 async function init() {
   const resolved = await resolveYear();

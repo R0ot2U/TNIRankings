@@ -6,7 +6,7 @@ let index = {};
 let year = null;
 let sortCol = 0;   // default: rank
 let sortDir = 1;   // 1 = asc
-const regionFilter = new Set(["NI"]);   // fixed to NI — includes every player with at least one NI event (overrides included); no filter UI
+const regionFilter = new Set(SITE_CONFIG.regionFilter);   // from assets/site-config.js — includes every player with an event in each listed region (empty = all); no filter UI
 
 const COLS = ["rank", "player_name", "total_points", "events_played", "best_finish", "region"];
 
@@ -64,7 +64,7 @@ function filtered() {
 }
 
 function filteredEventCount() {
-  return events.filter(e => regionFilter.has(e.region)).length;
+  return events.filter(e => regionFilter.size === 0 || regionFilter.has(e.region)).length;
 }
 
 function renderTable() {

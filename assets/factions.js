@@ -10,11 +10,11 @@ let rows = [];       // raw player rows from rankings.json
 let factions = [];   // aggregated per-faction rows (all views precomputed)
 let index = {};
 let year = null;
-let niPlayerCount = 0;
+let poolPlayerCount = 0;
 let sortCol = 2;    // default: the view's metric column
 let sortDir = -1;   // desc
 let currentView = "winrate";
-const regionFilter = new Set(["NI"]);   // fixed to NI, matches the main rankings page
+const regionFilter = new Set(SITE_CONFIG.regionFilter);   // from assets/site-config.js — includes every player with an event in each listed region (empty = all); no filter UI
 
 // better: -1 means higher metric value is better (desc rank), +1 means lower
 // is better (asc rank).
@@ -26,7 +26,7 @@ const VIEWS = {
     facFmt: v => fmtPoints(v),
     player: p => p.points,
     playerFmt: v => fmtPoints(v),
-    headerTitle: "Sum of every NI player's points earned in events played under this faction",
+    headerTitle: "Sum of every ranked player's points earned in events played under this faction",
     topTitle: "Top 3 scoring players for this faction",
   },
   winrate: {
@@ -36,7 +36,7 @@ const VIEWS = {
     facFmt: v => v == null ? "—" : `${(v * 100).toFixed(1)}%`,
     player: p => p.win_rate,
     playerFmt: v => v == null ? "—" : `${(v * 100).toFixed(1)}%`,
-    headerTitle: "Average win rate (win=1, draw=0.5, loss=0) across NI players who played this faction",
+    headerTitle: "Average win rate (win=1, draw=0.5, loss=0) across ranked players who played this faction",
     topTitle: "Top 3 players by win rate for this faction",
   },
   x1: {
@@ -46,7 +46,7 @@ const VIEWS = {
     facFmt: v => fmtPoints(v),
     player: p => p.x1_points,
     playerFmt: v => fmtPoints(v),
-    headerTitle: "Total X-1 points (1pt per 3-round X-1, 2pts per 5+ round X-1) earned by NI players of this faction",
+    headerTitle: "Total X-1 points (1pt per 3-round X-1, 2pts per 5+ round X-1) earned by ranked players of this faction",
     topTitle: "Top 3 players by X-1 points for this faction",
   },
 };
@@ -72,7 +72,7 @@ async function init() {
     `${year} season · ${index.window ? index.window.start + " → " + index.window.end : ""}`;
 
   const pool = rows.filter(r => regionMatches(r.regions, regionFilter, r.included_override));
-  niPlayerCount = pool.length;
+  poolPlayerCount = pool.length;
   factions = aggregateFactions(pool);
 
   renderTable();
@@ -217,7 +217,7 @@ function renderTable() {
   const data = filtered();
   document.getElementById("row-count").textContent = `${data.length} factions`;
   document.getElementById("build-info").textContent =
-    `${factions.length} factions · ${niPlayerCount} players`;
+    `${factions.length} factions · ${poolPlayerCount} players`;
   const tbody = document.getElementById("factions-tbody");
   if (!data.length) {
     tbody.innerHTML = `<tr><td colspan="5" class="empty">No factions match.</td></tr>`;
