@@ -1,0 +1,44 @@
+{
+  "user_id": "J0pwwZWBnqHC",
+  "player_name": "Fionn Higgins",
+  "total_points": 27.391,
+  "events_played": 1,
+  "best_finish": 17,
+  "regions": [
+    "NI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "fEZQMALeXaiE",
+      "prefix": "carrick_club_learning_tournament_fEZQMALeXaiE",
+      "event_name": "Carrick Club Learning Tournament",
+      "date": "2026-07-11",
+      "region": "NI",
+      "field_size": 23,
+      "rounds": 12,
+      "placing": 17,
+      "max_points": 90,
+      "points": 27.391,
+      "faction": null,
+      "team": null,
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 7,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Unknown",
+      "points": 27.391,
+      "events_played": 1,
+      "games_played": 8,
+      "win_rate": 0.125,
+      "x1_points": 0
+    }
+  ],
+  "rank": 386
+}

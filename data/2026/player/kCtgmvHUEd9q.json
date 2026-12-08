@@ -1,0 +1,44 @@
+{
+  "user_id": "kCtgmvHUEd9q",
+  "player_name": "Kyle Jordan",
+  "total_points": 62.609,
+  "events_played": 1,
+  "best_finish": 8,
+  "regions": [
+    "NI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "fEZQMALeXaiE",
+      "prefix": "carrick_club_learning_tournament_fEZQMALeXaiE",
+      "event_name": "Carrick Club Learning Tournament",
+      "date": "2026-07-11",
+      "region": "NI",
+      "field_size": 23,
+      "rounds": 12,
+      "placing": 8,
+      "max_points": 90,
+      "points": 62.609,
+      "faction": "Adeptus Custodes",
+      "team": null,
+      "forced": false,
+      "wins": 3,
+      "draws": 0,
+      "losses": 3,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Adeptus Custodes",
+      "points": 62.609,
+      "events_played": 1,
+      "games_played": 6,
+      "win_rate": 0.5,
+      "x1_points": 0
+    }
+  ],
+  "rank": 249
+}

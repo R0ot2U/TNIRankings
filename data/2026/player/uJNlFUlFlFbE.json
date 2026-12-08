@@ -1,0 +1,44 @@
+{
+  "user_id": "uJNlFUlFlFbE",
+  "player_name": "Richard James",
+  "total_points": 39.13,
+  "events_played": 1,
+  "best_finish": 14,
+  "regions": [
+    "NI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "fEZQMALeXaiE",
+      "prefix": "carrick_club_learning_tournament_fEZQMALeXaiE",
+      "event_name": "Carrick Club Learning Tournament",
+      "date": "2026-07-11",
+      "region": "NI",
+      "field_size": 23,
+      "rounds": 12,
+      "placing": 14,
+      "max_points": 90,
+      "points": 39.13,
+      "faction": "Grey Knights",
+      "team": null,
+      "forced": false,
+      "wins": 1,
+      "draws": 0,
+      "losses": 9,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Grey Knights",
+      "points": 39.13,
+      "events_played": 1,
+      "games_played": 10,
+      "win_rate": 0.1,
+      "x1_points": 0
+    }
+  ],
+  "rank": 328
+}

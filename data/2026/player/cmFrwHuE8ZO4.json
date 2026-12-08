@@ -1,0 +1,44 @@
+{
+  "user_id": "cmFrwHuE8ZO4",
+  "player_name": "Reuben Jordan",
+  "total_points": 66.522,
+  "events_played": 1,
+  "best_finish": 7,
+  "regions": [
+    "NI"
+  ],
+  "team": null,
+  "events": [
+    {
+      "event_id": "fEZQMALeXaiE",
+      "prefix": "carrick_club_learning_tournament_fEZQMALeXaiE",
+      "event_name": "Carrick Club Learning Tournament",
+      "date": "2026-07-11",
+      "region": "NI",
+      "field_size": 23,
+      "rounds": 12,
+      "placing": 7,
+      "max_points": 90,
+      "points": 66.522,
+      "faction": "Chaos Daemons",
+      "team": null,
+      "forced": false,
+      "wins": 3,
+      "draws": 0,
+      "losses": 6,
+      "counts": true
+    }
+  ],
+  "included_override": false,
+  "faction_points": [
+    {
+      "faction": "Chaos Daemons",
+      "points": 66.522,
+      "events_played": 1,
+      "games_played": 9,
+      "win_rate": 0.3333,
+      "x1_points": 0
+    }
+  ],
+  "rank": 241
+}

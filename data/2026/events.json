@@ -276,6 +276,18 @@
     "forced": false
   },
   {
+    "event_id": "fEZQMALeXaiE",
+    "prefix": "carrick_club_learning_tournament_fEZQMALeXaiE",
+    "name": "Carrick Club Learning Tournament",
+    "date": "2026-07-11",
+    "region": "NI",
+    "field_size": 23,
+    "rounds": 12,
+    "max_points": 90,
+    "points_level": 1980,
+    "forced": false
+  },
+  {
     "event_id": "Lu1FQffE4bRt",
     "prefix": "Lu1FQffE4bRt",
     "name": "Brethern 11th ED RTT",
